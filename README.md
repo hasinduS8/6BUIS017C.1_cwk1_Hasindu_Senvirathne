@@ -1,8 +1,7 @@
 # Market Analysis and Stock Segmentation Using RFM
 
-**Module:** 6BUIS017W CRM & CM with Business Intelligence – Individual Coursework (CWK1)
-**Author:** Hasindu Senvirathne
-**Repository:** https://github.com/hasinduS8/6BUIS017C.1_cwk1_Hasindu_Senvirathne
+**Module:** 6BUIS017 CRM & CM with Business Intelligence – Individual Coursework (CWK1)
+**Author:** Hasindu Senevirathne
 
 ## Overview
 This project analyses S&P 500 shares from 1 January 2021 to 1 January 2025 (end date exclusive). It segments the shares in two separate ways:
