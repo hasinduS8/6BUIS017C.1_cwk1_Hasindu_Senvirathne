@@ -1,6 +1,6 @@
 # Market Analysis and Stock Segmentation Using RFM
 
-**Module:** 6BUIS017 CRM & CM with Business Intelligence – Individual Coursework (CWK1)
+**Module:** 6BUIS017C CRM & CM with Business Intelligence – Individual Coursework (CWK1)
 **Author:** Hasindu Senevirathne
 
 ## Overview
